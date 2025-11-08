@@ -1,0 +1,18 @@
+REPORTE MENSUAL - Generado: 2025-11-07 20:48:21
+----------------------------------------
+Total de libros: 10
+Libros prestados: 7
+Libros disponibles: 3
+Usuarios activos: 5
+Multas pendientes: $3,000
+Categoría más popular: Técnico (3 préstamos)
+Usuario más activo: Juan Pérez (2 libros)
+----------------------------------------
+Préstamos (todos):
+- Usuario 1000 | ISBN 978-1-40283-934-8 | Inicio 2025-11-07 | Estado Activo | Multa actual 0
+- Usuario 1000 | ISBN 123-4-56789-012-3 | Inicio 2025-11-07 | Estado Activo | Multa actual 0
+- Usuario 1001 | ISBN 978-1-23456-789-7 | Inicio 2025-10-18 | Estado Activo | Multa actual 3000
+- Usuario 1002 | ISBN 978-2-34567-890-4 | Inicio 2025-10-28 | Estado Activo | Multa actual 0
+- Usuario 1003 | ISBN 978-3-45678-901-1 | Inicio 2025-11-07 | Estado Activo | Multa actual 0
+- Usuario 1004 | ISBN 978-4-56789-012-8 | Inicio 2025-11-07 | Estado Activo | Multa actual 0
+- Usuario 1001 | ISBN 321-1-11111-111-1 | Inicio 2025-11-07 | Estado Activo | Multa actual 0
